@@ -39,7 +39,7 @@
 | [LigthBox-fe](https://github.com/CrhistianNinalaya/LigthBox-fe) | Interfaz Frontend | `TypeScript` |
 | [Proyecto_Aplicaciones_Moviles_I](https://github.com/CrhistianNinalaya/Proyecto_Aplicaciones_Moviles_I) | Gestión de inventario y empleados | `Kotlin` |
 
-<details>
+<details open>
 <summary>📈 Ver actividad y lenguajes en GitHub</summary>
 <br />
 <p align="center">

@@ -33,10 +33,10 @@
 
 | Project | Focus | Core Stack |
 | :--- | :--- | :--- |
-| [camera_ptz](https://github.com/CrhistianNinalaya/camera_ptz) | Real-time PTZ camera control | `TypeScript` `Fastify` `React` `Python` `Nx` |
 | [san-andreas-pathfinder-3d](https://github.com/CrhistianNinalaya/san-andreas-pathfinder-3d) | 3D pathfinding algorithms | `TypeScript` |
-| [LigthBox-fe](https://github.com/CrhistianNinalaya/LigthBox-fe) | Frontend interface | `TypeScript` |
 | [chat-asistencia-estudiante](https://github.com/CrhistianNinalaya/chat-asistencia-estudiante) | Academic MVC system | `Java` |
+| [camera_ptz](https://github.com/CrhistianNinalaya/camera_ptz) | Real-time PTZ camera control | `TypeScript` `Fastify` `React` `Python` `Nx` |
+| [LigthBox-fe](https://github.com/CrhistianNinalaya/LigthBox-fe) | Frontend interface | `TypeScript` |
 | [Proyecto_Aplicaciones_Moviles_I](https://github.com/CrhistianNinalaya/Proyecto_Aplicaciones_Moviles_I) | Inventory & employee management | `Kotlin` |
 
 <details>

@@ -43,6 +43,6 @@
 <summary>📈 Ver actividad y lenguajes en GitHub</summary>
 <br />
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CrhistianNinalaya&layout=donut&theme=transparent&hide_border=true" alt="Lenguajes más usados" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=CrhistianNinalaya&theme=transparent" alt="Lenguajes más usados" />
 </p>
 </details>
